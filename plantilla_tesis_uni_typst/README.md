@@ -226,3 +226,5 @@ python3 verificar_cifras.py   # debe imprimir OK
 Esta plantilla hereda la licencia de la obra original
 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). El texto de
 ejemplo es contenido demostrativo y puede reemplazarse libremente.
+
+El paquete Typst publicado en Typst Universe (`causal-uni-tesis`, [typst/packages#6501](https://github.com/typst/packages/pull/6501)) se distribuye bajo **MIT** (recomendación de la plataforma para paquetes de código fuente); el resto del repositorio se rige por CC BY 4.0.
