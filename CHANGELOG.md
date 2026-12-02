@@ -6,7 +6,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Versionado
 
 ### Added
 - `argument_audit_project/` (**argument-audit**, experimental): workspace Rust con verificador determinista de alegatos tipados (claims, dependencias, evidencia); `check`/`align`/`explain`; 99 tests y `clippy --all-targets -- -D warnings` limpio. Incluido en CI (`argument-audit`).
-- Paquete Typst Universe (en revisión, [typst/packages#6501](https://github.com/typst/packages/pull/6501)): `causal-uni-tesis` — MIT, sin homepage en el manifiesto, descripción en inglés; la `portada` acepta logo como `image()`.
+- Paquete Typst Universe — **publicado** 2026-12-02 ([typst/packages#6501](https://github.com/typst/packages/pull/6501)): `causal-uni-tesis` 0.1.0, MIT. Uso: `#import "@preview/causal-uni-tesis:0.1.0": *`.
 - CLI `tesis` (Rust, `tools/tesis/`): `tesis new` crea un proyecto personalizado a partir de la plantilla elegida y `tesis check` detecta placeholders sin sustituir. Incluido en CI (`cargo test`).
 - Banner del repositorio y README reescrito: comparación Typst↔LaTeX, FAQ, enlace a Discussions y Star History.
 - Archivos comunitarios: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CITATION.cff`, plantilla de PR y configuración de templates.

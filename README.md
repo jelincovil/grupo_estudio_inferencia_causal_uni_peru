@@ -153,7 +153,11 @@ flowchart TB
 
 Piezas de este repositorio consumibles por otras herramientas:
 
-- **Paquete Typst Universe `@preview/causal-uni-tesis:0.1.0`** — en revisión ([typst/packages#6501](https://github.com/typst/packages/pull/6501)). Uso, cuando se publique: `#import "@preview/causal-uni-tesis:0.1.0": *`. Mientras tanto, `tesis new` o la copia de la plantilla hacen el mismo trabajo.
+- **Paquete Typst Universe `@preview/causal-uni-tesis:0.1.0`** — **publicado** ([typst/packages#6501](https://github.com/typst/packages/pull/6501), merged 2026-12-02). Uso:
+
+  ```typst
+  #import "@preview/causal-uni-tesis:0.1.0": *
+  ```
 - **GitHub Action `verify-thesis`** (composite, en este repo) — compila ambas plantillas y verifica las cifras del ejemplo Monte Carlo en tu CI:
 
   ```yaml
